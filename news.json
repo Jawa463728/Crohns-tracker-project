@@ -72,22 +72,10 @@
     "published": "Thu, 03 Dec 2026 17:36:32 GMT"
   },
   {
-    "title": "Emerging Treatment Targets and Combo Therapies for Inflammatory Bowel Disease - Gastroenterology & Endoscopy News",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2dkb21JTV80LWE2TXhRTDNVTDZtcVFLTkhJNzJQR0FieWlCbkctcE9mV3RSNzhaY0Ixem9ETTdqajFxWUIwZkhTdWVrUDNiOGVQSjNtWmFZTEtVdHhJOGtpT2RsbmcxakdxcmN1VDJVR0JtM3lnSEl4UzNfOURwSTFselNnZmFId3Q1OFY2UC10UjJscFR5RWFORFR2NXpyTWtXT013OUxNT2hiMDhYdklRbVQyRWg4ZzBjSWtyclFMb2NhWkhaU0xEazZpZUhIYXc?oc=5",
-    "source": "Gastroenterology & Endoscopy News",
-    "published": "Fri, 18 Dec 2026 09:01:38 GMT"
-  },
-  {
     "title": "Upadacitinib demonstrates one-year effectiveness in refractory perianal Crohn’s disease - Hospital Healthcare Europe",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb1lGX1JhbVkwM2dOT3RTLUdJeVM4V2VVb3c5QVA4WWVFb1dHLTBLM2JvWUl2UU84eDhBV2ZxOTRKU0ZRVVljeWhyVXp3VWJ6R3dXODdyRmJwWEdmY3ZBX3NHWW9OdHlDNHlleVRJUy16VENPXzdrQkVLZklCcnVpTjJOckczNFVYLVFfMUE0VDExSWZOWi1YNGFCeVVpR1RFaGNaOE01U2tyVjlCcEM5Q2Nyc2o4WEFHNGRsT2hlTUNqSW1kZzIzMFhvQnh4VnlBVEF4ZzhsQk53OXpzcy1kQQ?oc=5",
     "source": "Hospital Healthcare Europe",
     "published": "Tue, 09 Jun 2026 07:00:00 GMT"
-  },
-  {
-    "title": "Inflammatory signaling reshapes metabolic pathways in pediatric Crohn’s disease ileal organoids - Nature",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3OV84Umg4eTYtY3pZSEtQQ0tCNUpRSWtVOTNQc2Z1MnA3UVRnRDI5YmJ2ajZRcW1wLUhSOEhsM2ZJQWticWRsMDlFeFpaSTVvQ0pZbjJGdWtfb3NrN2M0?oc=5",
-    "source": "Nature",
-    "published": "Thu, 26 Nov 2026 08:00:00 GMT"
   },
   {
     "title": "Crohn’s Disease Monocytes Promote Intestinal Inflammation - EMJ",
@@ -102,16 +90,22 @@
     "published": "Thu, 16 Jul 2026 07:00:00 GMT"
   },
   {
-    "title": "Contemporary management of Crohn’s disease: optimizing outcomes - Nature",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HYVFMRFpQdWFCdkhDUkNhVXBWSEwtVzByd0QtYnlTei1SNnBSaHdRZHNCT2ZvWG9xdlZPbmtnVjZHQndoUUVXU1dUdGhaSGdrMjFrSjV6QndRUGNMRkI4?oc=5",
+    "title": "Inflammatory signaling reshapes metabolic pathways in pediatric Crohn’s disease ileal organoids - Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3OV84Umg4eTYtY3pZSEtQQ0tCNUpRSWtVOTNQc2Z1MnA3UVRnRDI5YmJ2ajZRcW1wLUhSOEhsM2ZJQWticWRsMDlFeFpaSTVvQ0pZbjJGdWtfb3NrN2M0?oc=5",
     "source": "Nature",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+    "published": "Thu, 26 Nov 2026 08:00:00 GMT"
   },
   {
     "title": "Ustekinumab Plus Enteral Nutrition Improves Crohn’s Outcomes - EMJ",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdldkTGljeHd1VnRaVjlpdTQweHRsY0cyM2lqLVpxZ3l5em9VUWI4cFFpY3pjdlVOdmROV2YwWGc2UVlwbFQwYmJyNTNzb0JjVmR5NHY1WHdUUHlWU3Y0SjBlMGgybXM2RkZTVDBOdUYyRi0taFlueUExUFJOcVBiZWU3Nm1GM2JibUE0MXA3Q0RTNzAzWF85bVFQbFdWaVVXeFBvLVh4S25VMnFlaEE?oc=5",
     "source": "EMJ",
     "published": "Sat, 03 Oct 2026 07:00:00 GMT"
+  },
+  {
+    "title": "Contemporary management of Crohn’s disease: optimizing outcomes - Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HYVFMRFpQdWFCdkhDUkNhVXBWSEwtVzByd0QtYnlTei1SNnBSaHdRZHNCT2ZvWG9xdlZPbmtnVjZHQndoUUVXU1dUdGhaSGdrMjFrSjV6QndRUGNMRkI4?oc=5",
+    "source": "Nature",
+    "published": "Mon, 23 Nov 2026 08:00:00 GMT"
   },
   {
     "title": "Early coconut oil exposure suppresses chronic experimental Crohn’s disease via myristic acid and enhanced regulatory T cells - Nature",
@@ -132,21 +126,27 @@
     "published": "Fri, 31 Jul 2026 07:00:00 GMT"
   },
   {
-    "title": "Blair Memorial Flute Band Raises £1,441 for Crohn’s and Colitis UK (NI) at annual Christmas Carol Service - www.omaghnow.co.uk",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSUhtTWhsNDFtWnhkZndGRTBRMnhxVWw5QjZBd1dQdlJmZ3VOU25CNmFOQW9UUXJXYjFDY3luZFV3eW55QVJMdGNOMldnV0ZGV1k1VFg5NGRBRW9hTVhwbUx6OXJUZE1XNDRreGo0NUR3X1hFOXpSdy14ZHFVR2tkR0M1V0ZkNGV3TzVNcUJPRzYtZ2FBTmpzZGJxTlNtTEtTVEQwZzNKSmZaSjhDUmRqNlczV0ZGWnJ1Unh5R0VZQkZpOUV4bWcwZGlGSms3czBmNHdUNUd6elI3Zw?oc=5",
-    "source": "www.omaghnow.co.uk",
-    "published": "Sat, 19 Dec 2026 19:29:00 GMT"
-  },
-  {
-    "title": "Childhood diet high in fruit and fish linked to lower Crohn's disease risk - Medical Xpress",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnNVVHZVU0RFhLeS1BekZSUzhZRUI5N3JUT1pwNVk2UGNYTXBvTU9iUUJKc2FoWDFjbDlnczlVTTZ3SG41akFFWmxwTXBvWHFiU2NKdy12eFB0aE9BRzBOS2VtUjFlVzh0RGwyNkNzTHBqSFZySk1sMkVRWllzeDg?oc=5",
-    "source": "Medical Xpress",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT"
-  },
-  {
     "title": "Q&A: How a Physician With Crohn's Disease Approaches IBD Care - HCPLive",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDZ1UkNJQzVYVlR6emRwbmxyYkhDaXBCYTA2dDlzQ2lXcS1vM3c3YWdPNkc5Nm53akZqNVZfLUNkREFwbGRkSjBRQTgya1dxM0FpbDJjbkpFblo0R2xvYzFnWEU5R0tHQnE4a3dqWFMxX1YzdVRuOXNqSnVEV2lHVkljNlVYc1pYUTJFcjlB?oc=5",
     "source": "HCPLive",
     "published": "Thu, 20 Aug 2026 07:00:00 GMT"
+  },
+  {
+    "title": "Top-Down Therapy in Crohn’s Disease Linked to Improved 5-Year Outcomes - EMJ",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORklYMW9PX2kycFRMNFpnNDdrREdNbGxvMmdqdW1JQlhPd2UzRzdYU0NoNDBQTEFUWVJMcHQtVVBub0ZFUmIzd2dEUHFlMWNBN2tIa3NJYTVrNWhEMS03aTh2bGpmMFE4ZU9SSFJtZVpIbTFnX09vUlhnaDdMV1F2Qlp1ckQ5ZXZFckJzUThlaVM2NVFrNkRlakI3a2Z2Rk5JM2NCSGlCaVNJN2dNVWpNSGxSNmhucXZjRHNB?oc=5",
+    "source": "EMJ",
+    "published": "Sat, 19 Sep 2026 07:00:00 GMT"
+  },
+  {
+    "title": "Crohn’s Disease Imaging: Intestinal Ultrasound Matches MRI Performance - EMJ",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGt0UUY3b3lXUzlNMG5pSFFlSjBJYzl2ZE4ydFNVenlKUGhWbjd5MWxiTXNtUGlSX3NkTTdVMnFYWGp3VkNsanZqeG1HZVFTNHotQWI1QTk0aUNXVEJZSGwwWWlPQWQwNmJwMnpQWlctWGlJZ1BWVHRuVGxieFVtZTZLSm9idWZaMTNOSE9JaVAxRnZZVzIyQ2lRU052UnRjWkhMY0hFRnVaMHRVTUlpTA?oc=5",
+    "source": "EMJ",
+    "published": "Wed, 17 Jun 2026 07:00:00 GMT"
+  },
+  {
+    "title": "Children’s National research reveals new insights into growth impairment in pediatric Crohn's disease - Children's National",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb244SHBESzJqTkd2OHlDZmlScXVDbEVJc0o5RU9FLW9CMTRwSDBwaVZmRUJuRzhSNk9zdkdERS16dzh4UlhPNDd5RUZIT1V0VVl1VE9vcklYVThZbkNLVUJLQjA1UTFyOTh0bXdlR0ZKd3V5VXlFT3EwQTBxcnVoQ2VWdkpUaDNuVkF6YW5Sc2R5RVBPRlB5NEVaMGZVZGNucVZPMGNNUG16aWgyblphVG1MYmpXbWxqSDZjN2k2WDV0eHdCUlJPRmZmRlRYN09FRUgzX1BEdjZNdjd0T0ZOWEpZRQ?oc=5",
+    "source": "Children's National",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   }
 ]
